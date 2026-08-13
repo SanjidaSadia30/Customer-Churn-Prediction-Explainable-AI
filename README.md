@@ -8,11 +8,6 @@ An end-to-end machine learning project that predicts customer churn for an e-com
 
 Losing customers costs more than keeping them — acquiring a new customer is far more expensive than retaining an existing one. This project doesn't stop at just predicting churn — it builds a full pipeline that predicts *who* is likely to churn, explains *why* using **SHAP**, and recommends a specific retention action for each at-risk customer.
 
-## 🔗 Live App
-
-Try the app here: **[Live Demo](your-streamlit-link)**
-
-*(may take a few seconds to wake up if inactive)*
 
 ## Workflow
 
