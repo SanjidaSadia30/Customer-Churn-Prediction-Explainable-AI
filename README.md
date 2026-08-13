@@ -55,7 +55,7 @@ The final model was deployed as an interactive **Streamlit** application for rea
 
 ![Streamlit App](screenshots/app_screenshot.png)
 
-## 🛠️ Tools & Technologies
+##  Tools & Technologies
 
 * **Language:** Python
 * **Machine Learning & Analysis:** Scikit-Learn, XGBoost, Pandas, NumPy, SHAP
