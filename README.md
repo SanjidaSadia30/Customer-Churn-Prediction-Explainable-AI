@@ -39,13 +39,14 @@ The reduced business-feature model made the app input simpler, but its performan
 
 Model predictions are not left as a black box. **SHAP (SHapley Additive exPlanations)** is used to make the model **explainable** — showing exactly which features push a customer's churn risk up or down, both globally (across all customers) and individually (per customer).
 
+**Impact Direction (Beeswarm)**
+
+![SHAP Beeswarm Plot](screenshots/shap_beeswarm.png)
+
 **Global Feature Importance**
 
 ![SHAP Global Feature Importance](screenshots/shap_bar.png)
 
-**Impact Direction (Beeswarm)**
-
-![SHAP Beeswarm Plot](screenshots/shap_beeswarm.png)
 
 ## Retention Action Engine
 
