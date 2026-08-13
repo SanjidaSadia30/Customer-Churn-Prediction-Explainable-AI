@@ -1,0 +1,8 @@
+streamlit
+pandas
+numpy
+xgboost
+scikit-learn==1.6.1
+shap
+matplotlib
+joblib
