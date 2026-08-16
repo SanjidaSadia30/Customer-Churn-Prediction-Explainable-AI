@@ -58,7 +58,7 @@ The final model was deployed as an interactive **Streamlit** application for rea
 ##  Tools & Technologies
 
 * **Language:** Python
-* **Machine Learning & Analysis:** Scikit-Learn, XGBoost, Pandas, NumPy, SHAP
+* **Machine Learning & Analysis:** Scikit-Learn, XGBoost,SHAP
 * **Web App Framework:** Streamlit
 * **Visualization:** Matplotlib, Seaborn
 * **Environment:** VS Code & Kaggle
