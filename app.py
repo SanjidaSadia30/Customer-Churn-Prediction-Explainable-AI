@@ -51,8 +51,7 @@ def load_artifacts():
     return model, preprocessor
 
 
-# FIX (perf): SHAP TreeExplainer only depends on the trained model, so it's
-# cached separately instead of being rebuilt on every single predict click.
+
 @st.cache_resource
 def load_explainer(_model):
     return shap.TreeExplainer(_model)
